@@ -1,0 +1,3 @@
+SELECT SEXO,COUNT(SEXO) AS QUANT 
+FROM dengue.caso_dengue 
+GROUP BY(SEXO)  
